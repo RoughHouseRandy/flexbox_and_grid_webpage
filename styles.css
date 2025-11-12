@@ -1,0 +1,61 @@
+body{
+    background-color: pink;
+}
+.main-container{
+    margin:0 auto;
+    padding:0;
+    height:900px;
+    width:900px;
+    display:grid;
+    grid-template-columns: 1fr 2fr 1fr ;
+
+}
+header{
+background-color:green;
+grid-column:1 / 4;
+height:100px;
+margin:10px 10px;
+padding:10px;
+}
+h1{
+    font-display:center;
+    padding:10px;
+}
+#aside-1{
+background-color:orange;
+grid-column:1/2;
+height:800px;
+margin:10px 10px 10px 0px;
+padding:10px;
+}
+main{
+    grid-column: 2/3;
+    background-color:red;
+    margin-top:10px;
+    margin-bottom:10px;
+    padding:10px;
+    
+}
+#images{
+    height:600px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+   
+}
+#aside-2{
+background-color:blue;
+grid-column:3/4;
+height:800px;
+margin: 10px 0px 10px 10px;
+padding:10px;
+}
+footer{
+    background-color:teal;
+    grid-column:1/4;
+    height:100px;
+    margin-top:10px 10px;
+    padding:10px;
+}
